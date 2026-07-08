@@ -581,7 +581,7 @@ wheels = [
 
 [[package]]
 name = "hipe-ocrepair-scorer"
-version = "0.9.0"
+version = "0.9.9"
 source = { editable = "HIPE-OCRepair-scorer" }
 dependencies = [
     { name = "jiwer" },
